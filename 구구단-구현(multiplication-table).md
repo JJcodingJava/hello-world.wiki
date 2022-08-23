@@ -35,3 +35,8 @@ public class multiplicationTable {
 > 구구단의 몇단을 넣을지 값을 scannner 함수를 통해 넣는다.
 > 이때 넣는 값이 숫자가 되기 위해 int value = Integer.parseInt(scanner.nextLine()); 을 적> 용한다. 
 > 구구단을 계산하는 class를 따로 만들어서 main함수를 조금 더 효율적으로 만든다. 
+
+
+## 구구단 구현 (배열을 활용)
+
+```
