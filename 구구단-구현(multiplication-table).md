@@ -5,20 +5,27 @@ import java.util.Scanner;
 
 class gugudan {
     public gugudan(int value) {
-        int i =1;
-        while (i<=9){
-            int result = value*i;
-            System.out.println(result);
-            i++;
+        if (value < 2 || value >9){
+            System.out.println("2와 9사이의 값을 넣어주세요.");
+        }
+        else {
+            int i =1;
+            while (i<=9){
+                int result = value*i;
+                System.out.println(result);
+                i++;
+        }
         }
     }
 }
 
 public class multiplicationTable {
     public static void main(String[] args) {
-        Scanner scanner = new Scanner(System.in);
+        System.out.println("구구단 중 출력할 단은?");
 
+        Scanner scanner = new Scanner(System.in);
         int value = Integer.parseInt(scanner.nextLine());
+
         System.out.println(value+"table");
         new gugudan(value);
     }
