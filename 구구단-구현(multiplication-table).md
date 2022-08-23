@@ -59,3 +59,28 @@ public class multiplicationTable {
 ```
 
 *배열에 구구단 값을 넣음으로써 공간에 데이터값을 저장하는 법을 익힘
+
+## 배열을 이용하여 구구단 만드는 다른방법
+
+```
+import java.util.Scanner;
+
+public class multiplicationTable {
+    public static int[] calculate(int times){
+        int[] result = new int[9]; //크기가 9인 새로운 배열 result 생성
+        for(int i=0; i<result.length; i++){
+            result[i] = times * (i+1);
+        }
+        return result;
+    }
+
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        int times = Integer.parseInt(scanner.nextLine());
+        int[] result = calculate(times);
+        for(int i=0;i<result.length;i++){
+            System.out.println(result[i]);
+        }
+    }
+}
+```
