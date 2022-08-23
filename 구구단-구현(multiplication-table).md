@@ -1,0 +1,30 @@
+# 구구단 구현
+
+```
+import java.util.Scanner;
+
+class gugudan {
+    public gugudan(int value) {
+        int i =1;
+        while (i<=9){
+            int result = value*i;
+            System.out.println(result);
+            i++;
+        }
+    }
+}
+
+public class multiplicationTable {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+
+        int value = Integer.parseInt(scanner.nextLine());
+        System.out.println(value+"table");
+        new gugudan(value);
+    }
+}
+```
+
+> 구구단의 몇단을 넣을지 값을 scannner 함수를 통해 넣는다.
+> 이때 넣는 값이 숫자가 되기 위해 int value = Integer.parseInt(scanner.nextLine()); 을 적> 용한다. 
+> 구구단을 계산하는 class를 따로 만들어서 main함수를 조금 더 효율적으로 만든다. 
