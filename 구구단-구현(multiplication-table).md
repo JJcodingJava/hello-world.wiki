@@ -37,6 +37,25 @@ public class multiplicationTable {
 > 구구단을 계산하는 class를 따로 만들어서 main함수를 조금 더 효율적으로 만든다. 
 
 
-## 구구단 구현 (배열을 활용)
+#  구구단 구현 (배열을 활용)
 
 ```
+import java.util.Scanner;
+
+public class multiplicationTable {
+    public static void main(String[] args) {
+        int[] result = new int[9]; //배열의 크기를 9로 설정
+        Scanner scanner = new Scanner(System.in);
+        int num = Integer.parseInt(scanner.nextLine());
+
+        for(int i=0; i< result.length; i++){
+            result[i] = num*(i+1);
+        }
+        for(int i=0;i< result.length; i++){
+            System.out.println(result[i]);
+        }
+    }
+}
+```
+
+*배열에 구구단 값을 넣음으로써 공간에 데이터값을 저장하는 법을 익힘
