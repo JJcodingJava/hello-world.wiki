@@ -87,6 +87,8 @@ public class multiplicationTable {
 
 # 구구단 구현(method 사용)
 
+*2개의 method - calculate, print 를 사용하여 보다 간단한 코딩으로 변환
+
 ```
 public class gugudan {
     public static int[] calculate(int times){ //int[] -> 출력이 되는 형식
