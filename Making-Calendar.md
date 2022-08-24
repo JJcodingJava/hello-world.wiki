@@ -135,6 +135,7 @@ public class CalendarPrompt {
             }
             else{
                 int maxdays = daysOfMonth(month);
+                System.out.printf("<<%9d      >>\n",month);
                 System.out.println("su mo tu we th fr sa");
                 for (int j=1; j <= maxdays; j++){
                     System.out.printf("%3d",j);
