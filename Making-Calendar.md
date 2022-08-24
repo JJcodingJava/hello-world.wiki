@@ -58,3 +58,51 @@ public class Calender {
     }
 }
 ```
+
+# Show the calendar 
+
+* 입력하는 숫자(월) 에 따라서 해당하는 캘린더의 모습을 보여준다. 
+* -1 을 입력 시 프로그램을 종료한다. 
+* 1~12 월 이외의 숫자를 넣을 시 재입력을 요구한다. 
+
+```
+import java.util.Scanner;
+
+public class CalendarPrompt {
+    private static int[] max_days ={31,28,31,30,31,30,31,31,30,31,30,31};
+    public static int daysOfMonth(int month){
+        return(max_days[month-1]);
+    }
+
+    public static void main(String[] args) {
+        while(true){
+            System.out.println("Enter the month");
+            System.out.print("> ");
+            Scanner a = new Scanner(System.in);
+            int month = a.nextInt();
+
+            if(month == -1) {
+                System.out.println("bye!");
+                break;
+            }
+
+            if (month<1 || month >12 ){
+                System.out.println("Entered wrong month. Please enter number between 1,12");
+            }
+            else{
+                System.out.println("sun mon tue wed thu fri sat");
+                System.out.println(" 1   2   3   4   5   6   7");
+                System.out.println(" 8   9   10  11  12  13  14");
+                System.out.println(" 15  16  17  18  19  20  21");
+                System.out.println(" 22  23  24  25  26  27  28");
+                if (daysOfMonth(month)==31){
+                    System.out.println(" 29  30  31 ");
+                }
+                else if (daysOfMonth(month)==30) {
+                    System.out.println(" 29  30 ");
+                }
+            }
+        }
+    }
+}
+```
