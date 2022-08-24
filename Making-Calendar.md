@@ -106,3 +106,45 @@ public class CalendarPrompt {
     }
 }
 ```
+
+>위의 코딩은 날짜를 하나하나 입력을 해야하므로 그 과정을 생략하는 코드를 넣어보자.
+
+```
+import java.util.Scanner;
+
+public class CalendarPrompt {
+    private static int[] max_days ={31,28,31,30,31,30,31,31,30,31,30,31};
+    public static int daysOfMonth(int month){
+        return(max_days[month-1]);
+    }
+
+    public static void main(String[] args) {
+        while(true){
+            System.out.println("Enter the month");
+            System.out.print("> ");
+            Scanner a = new Scanner(System.in);
+            int month = a.nextInt();
+
+            if(month == -1) {
+                System.out.println("bye!");
+                break;
+            }
+
+            if (month<1 || month >12 ){
+                System.out.println("Entered wrong month. Please enter number between 1,12");
+            }
+            else{
+                int maxdays = daysOfMonth(month);
+                System.out.println("su mo tu we th fr sa");
+                for (int j=1; j <= maxdays; j++){
+                    System.out.printf("%3d",j);
+                    if(j%7==0){
+                        System.out.println();
+                    }
+                }
+            }
+            System.out.println();
+        }
+    }
+}
+```
