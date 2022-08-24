@@ -117,3 +117,28 @@ public class gugudan {
 }
 
 ```
+# 구구단 (입력한 두 숫자에 따른 구구단)
+
+>","로 구분하는 두 숫자를 문자열로 받고 이를 다시 각각의 숫자(int)값으로 변환하여 계산.
+
+```
+import java.util.Scanner;
+
+public class GugudanFinal {
+    public static void main(String[] args) {
+        Scanner scanner = new Scanner(System.in);
+        String num = scanner.nextLine(); //문자열로 받는 이유. 아래에 쓰이는 ","때문에
+
+        String[] splitedNum = num.split(","); //","을 기준으로 숫자를 나눈다.
+
+        int first = Integer.parseInt(splitedNum[0]); // 각 문자를 int 값으로 변환.
+        int second = Integer.parseInt(splitedNum[1]);
+
+        for(int i=2; i<= first; i++){
+            for(int j=1; j<=second; j++){
+                System.out.println(i+"*"+j+"="+(i*j) );
+            }
+        }
+    }
+}
+```
