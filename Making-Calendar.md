@@ -19,6 +19,7 @@ public class Calender {
 #  Print the days of the month I input
 
 * use 'array' and 'if'
+* make the code repeat 'n' times.
 
 ```
 import java.util.Scanner;
@@ -40,12 +41,20 @@ public class Calender {
                 }
             }
         }
-        System.out.println("enter the month");
         Scanner scanner = new Scanner(System.in);
-        int month = Integer.parseInt(scanner.nextLine());
+        System.out.println("how many times repeat the code?");
+        int repeat = scanner.nextInt();
+        int a = 0;
+        while (a < repeat){
+            System.out.println("enter the month");
+            Scanner months = new Scanner(System.in);
+            int month = Integer.parseInt(months.nextLine());
+            int days = daysOfMonth[month-1];
 
-        int days = daysOfMonth[month-1];
+            System.out.println("days of month "+month+" is "+days);
+            a++;
+        }
 
-        System.out.println("days of month "+month+" is "+days);
     }
 }
+```
