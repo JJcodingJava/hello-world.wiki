@@ -84,3 +84,34 @@ public class multiplicationTable {
     }
 }
 ```
+
+# 구구단 구현(method 사용)
+
+```
+public class gugudan {
+    public static int[] calculate(int times){ //int[] -> 출력이 되는 형식
+        int[] result = new int[9];
+        for(int i=0; i < result.length; i++) {
+            result[i] = times * (i + 1);
+        }
+        return result; //int[] 타입인 result를 return 한다.
+    }
+
+    public static void print(int[] result){ //입력값만 있지 출력(return 값이 없다)->void
+        for(int i=1; i<result.length;i++){
+            System.out.println(result[i]);
+        }
+    }
+
+
+    public static void main(String[] args) {
+
+        for(int i=2; i<10; i++) {
+            int[] result = calculate(i);
+
+            print(result);
+        }
+    }
+}
+
+```
